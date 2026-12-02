@@ -1060,12 +1060,30 @@ export const PLATES = [
   ],
   relatedEssay: 'SA-023',
 },
+{
+  id: 'P059',
+  number: 'LIX',
+  title: 'The Reference, the Intersection and the Fruit',
+  slug: 'the-reference-the-intersection-and-the-fruit',
+  image: '/plates/p059-productive-functionality.png',
+  summary: 'Visual compression of C022 — The Constitution of Productive Functionality. The invariant reference descends through successive intersections; present admission preserves future viability within the declared operating envelope. Integrity governs the intersection; productive functionality preserves the possibility of the next.',
+  governingCondition: 'Invariant Reference → Intersection → Admission → Reality Contact → Verified Fruit',
+  description: 'Plate LIX encodes C022 — The Constitution of Productive Functionality: The Temporal Geometry of Invariant Governance. Classification: Constitutional Architecture · Final Editorial Edition. Research designation: GFA-001. Central geometry: the invariant reference I* descends through successive temporal intersections t0, t1, t2, each opening differentiated future possibilities, into the safe region X_safe and the protected viability region K ⊆ X_safe. An admissible action a ∈ S_t carries X_t to X_t+1 inside K; a nonrecoverable trajectory originates inside K and exits it while remaining within the immediate safe region. Recoverability attaches to the selected action under every modeled disturbance: a ∈ S_t ⇒ f(X_t, a, d) ∈ K for all d. Numbered panels: I Invariant Reference; II LRT/KPCS (I* → I^k → R(t)); III TFAL (functional expansion, contraction and restoration within the governing contract); IV Life–Liberty (standing, not capacity); V NSRL-11 (strict and avoidable sacrifice); VI Rule 19 (productive subtraction); VII IGPS (identity witness); VIII Engine 2 (A_k = G(I*) ⊕ F(D_k)); IX GFA-001; X Viability; XI Recoverability; XII Reality Contact (R(t) relational realization, distinct from RC_t reality contact); XIII Operational dispositions EXECUTE, RESTORE, HALT, WITNESS — not a mandatory sequence; XIV Temporal valuation over a declared horizon with terminal value; XV Whole-system boundary R_total = R_direct + R_induced + R_governance; XVI Raptor 1 → Raptor 3 as an illustrative case of productive integration (reported design figures); XVII Intelligence under governance; XVIII Self-application; XIX Evidence governance (Supported, Refuted, Open, Retire); XX Closure; XXI Foundational layers; XXII Key formal relations; XXIII Status; XXIV Purpose. Status: constitutional orientation established within the framework; engineering expression accountable to comparative evidence; empirical verification pending; execution authority not conferred. Integrity governs the intersection. Productive functionality preserves the possibility of the next. Lineage: C020 → C021 → C022 → P059.',
+  volume: 'Cross-Volume · Constitutional Architecture · Productive Functionality · GFA-001',
+  chapter: 'C-Series · Constitutional Architecture · Final Editorial Edition · The Constitution of Productive Functionality',
+  linkedVars: ['xstar', 'phi'],
+  linkedGlossary: [
+    { label: 'I*', anchor: 'xstar' },
+    { label: 'Φ(x; I*)', anchor: 'phi' },
+  ],
+  relatedEssay: 'C022',
+},
 ]
 
 export const PLATES_META = {
   title: 'System Plates',
   subtitle: 'Canonical Structural Artifacts',
-  description: 'Fifty-seven plates constitute the visual authority layer of the Standing State system. Each plate encodes a structural condition — not decorative content. Glossary fixes meaning. Plates fix form. P048 is reserved pending constitutional review of C014.',
-  count: 57,
+  description: 'Fifty-eight plates constitute the visual authority layer of the Standing State system. Each plate encodes a structural condition — not decorative content. Glossary fixes meaning. Plates fix form. P048 is reserved pending constitutional review of C014.',
+  count: 58,
   volume: 'Volume I + Volume II (mixed) — The Biological Sabbath of Being Healthier · The Law of Growth',
 }
