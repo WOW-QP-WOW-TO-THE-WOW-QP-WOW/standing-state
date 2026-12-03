@@ -1,5 +1,4 @@
 import Head from 'next/head'
-import { useRouter } from 'next/router'
 
 const DOCTRINE_PAGES = {
   'ethics-of-invariance': {
@@ -411,9 +410,23 @@ const DOCTRINE_PAGES = {
     pdfHref: null,
   },
 }
-export default function DoctrineSlugPage() {
-  const router = useRouter()
-  const { slug } = router.query
+
+// Prerender every registered doctrine at build time so the complete doctrine
+// is present in the initial HTML (crawlers, link previews, research agents).
+// Previously the slug came from useRouter(), which is empty during static
+// prerender, so the served HTML contained the "not registered" fallback.
+export async function getStaticPaths() {
+  return {
+    paths: Object.keys(DOCTRINE_PAGES).map(slug => ({ params: { slug } })),
+    fallback: false,
+  }
+}
+
+export async function getStaticProps({ params }) {
+  return { props: { slug: params.slug } }
+}
+
+export default function DoctrineSlugPage({ slug }) {
 
   const item = DOCTRINE_PAGES[slug]
 
