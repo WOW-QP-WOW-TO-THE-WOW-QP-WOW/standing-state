@@ -888,10 +888,10 @@ export default function TheConstitutionOfProductiveFunctionality() {
               <span className="canonNavTitle">C021 · Wisdom in the Age of Artificial Intelligence</span>
             </a>
             <a className="canonNavIndex" href="/essays">Essays</a>
-            <span className="canonNavLink canonNavNext" style={{ opacity: 0.55 }}>
+            <a className="canonNavLink canonNavNext" href="/essays/canonical/intelligence-in-service-of-lawful-continuity">
               <span className="canonNavDir">Next</span>
-              <span className="canonNavTitle">Future Inquiry · No successor registered</span>
-            </span>
+              <span className="canonNavTitle">C023 · Intelligence in Service of Lawful Continuity</span>
+            </a>
           </div>
 
         </div>
