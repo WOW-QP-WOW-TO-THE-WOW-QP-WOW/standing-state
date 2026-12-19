@@ -1376,6 +1376,17 @@ const ESSAYS = [
   note: 'Constitutional Architecture · Final Editorial Edition · Standing State Press. Research designation: GFA-001. Architecture: Standing State · Engine 2 · IGPS. Companion plate: P059 — The Reference, the Intersection and the Fruit. Corpus lineage: C020 → C021 → C022. Governing relationships: LRT/KPCS → TFAL → Life–Liberty → NSRL-11 → Rule 19 → IGPS → Engine 2 → GFA-001. The Constitution of Productive Functionality establishes a governing architecture through which differentiated functionality may develop without sacrificing the invariant reference, legitimate jurisdiction or protective capacity through which its expression becomes admissible. TFAL establishes identity before expression. Life–Liberty establishes standing and universal restraint. NSRL-11 distinguishes sacrifice from productive investment. Rule 19 recognizes subtraction, integration, preservation, restraint and restoration as legitimate directions of advancement. The constitution extends present admissibility into the preservation of future admissibility. Constitutional orientation: established within the framework. Engineering expression: accountable to comparative evidence. Empirical superiority: not established by constitutional declaration. Physical and autonomous execution authority: not conferred. Integrity is the geometry. Results are the metric. Authored by Leon Powdar. ORCID: 0009-0004-1026-4357.',
   mirrorUrl: '/essays/canonical/the-constitution-of-productive-functionality',
 },
+{
+  id: 'C023',
+  title: 'Intelligence in Service of Lawful Continuity: The Integration of Intelligence Functionality into LRT/KPCS Intersection Governance',
+  mediumUrl: '',
+  axis1: 'PLT-COORD',
+  axis2: 'VOL-CROSS',
+  axis3: 'REG-CONST',
+  flag: 'M',
+  note: 'Constitutional Architecture · Rev. 005c · Candidate publication by author ruling, 19 December 2026 · Standing State Press. Companion plate: P060 (candidate d) — Intelligence in Service of Lawful Continuity. Registration: SSP-C023-VR-011. Corpus lineage: C021 → C022 → C023. Intelligence, considered independently of identity, purpose and governing restraint, can increase computational capability without necessarily increasing productive functionality. TFAL establishes identity before expression; LRT concerns the law-governed realization of relationships; KPCS (King, Priest, Clairvoyant, Servant) constitutes differentiated intersection governance. Intelligence calculates what can be done with what is available. Wisdom governs what should be done to keep the Traveler arriving alive. Manuscript and graphical conformance source-reported approved; registration is not independent scientific validation. Freeze: HOLD. Execution authority: not conferred. Authored by Leon Powdar. ORCID: 0009-0004-1026-4357.',
+  mirrorUrl: '/essays/canonical/intelligence-in-service-of-lawful-continuity',
+},
 ]
 
 // ── FILTER COMPONENT ─────────────────────────────────────────
