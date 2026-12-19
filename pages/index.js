@@ -368,6 +368,11 @@ export default function Home() {
               <span className="systemLinkTitle">Sources →</span>
               <span className="systemLinkSub">Precursor and reference material absorbed into the system.</span>
             </a>
+            <a href="/system/registrations" className="systemLinkCard">
+              <span className="systemLinkLabel">Registration Layer</span>
+              <span className="systemLinkTitle">Registrations →</span>
+              <span className="systemLinkSub">Research and verification registrations. Registration ≠ Verification ≠ Publication.</span>
+            </a>
           </div>
         </div>
       </section>
