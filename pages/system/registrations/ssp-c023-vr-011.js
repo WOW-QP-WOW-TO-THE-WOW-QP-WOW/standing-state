@@ -7,9 +7,11 @@
  * fd81c5549b1223fe9b49159f371a59ad0712114d.
  *
  * Publication scope: this page publishes the registration summary only.
- * Not published here: the C023 manuscript, the P060 plate, and the externally
- * held evidence archive. C023 freeze and publication: HOLD. Execution
- * authority: NOT CONFERRED.
+ * Not published here: the externally held evidence archive. The C023
+ * manuscript and P060 plate are published separately as a candidate by
+ * author ruling of 19 December 2026 (recorded below, separately from the
+ * 5 December registration, whose statuses are retained as registered).
+ * Freeze: HOLD. Execution authority: NOT CONFERRED.
  *
  * Verification results on this page are reproduced as recorded in the
  * registration. They are source-reported. This page is not a new independent
@@ -26,9 +28,9 @@ import Head from 'next/head'
 
 const PAGE_TITLE = 'SSP-C023-VR-011 — Registration Summary — Standing State Press'
 const PAGE_DESC =
-  'Registration summary and recorded status for SSP-C023-VR-011, C023 — Verification, Traceability and Resolution Record 11. Registration ≠ Verification ≠ Publication. C023 freeze and publication: HOLD. Execution authority: NOT CONFERRED.'
+  'Registration summary and recorded status for SSP-C023-VR-011, C023 — Verification, Traceability and Resolution Record 11. Registration ≠ Verification ≠ Publication. C023 published as a candidate by author ruling, 19 December 2026. Freeze: HOLD. Execution authority: NOT CONFERRED.'
 const SOCIAL_DESC =
-  'Registration summary only. Registration ≠ Verification ≠ Publication. Freeze and publication: HOLD. Execution authority: NOT CONFERRED.'
+  'Registration summary only. Registration ≠ Verification ≠ Publication. C023 candidate publication: 19 December 2026. Freeze: HOLD. Execution authority: NOT CONFERRED.'
 
 const th = {
   textAlign: 'left',
@@ -43,11 +45,11 @@ const td = {
   borderBottom: '1px solid var(--border)',
   verticalAlign: 'top',
 }
-const tdKey = { ...td, color: 'var(--gold-dim)', whiteSpace: 'nowrap' }
+const tdKey = { ...td, color: 'var(--gold-dim)', width: '32%' }
 const mono = { fontFamily: 'monospace', fontSize: '0.85em', wordBreak: 'break-all' }
 const tableStyle = { borderCollapse: 'collapse', width: '100%', fontSize: '0.95em' }
 const tableWrap = { overflowX: 'auto', margin: '1rem 0' }
-const statusStyle = { fontWeight: 600, whiteSpace: 'nowrap' }
+const statusStyle = { fontWeight: 600 }
 
 function KV({ rows }) {
   return (
@@ -79,8 +81,8 @@ const RECORD_ROWS = [
   ['Author', 'Leon Powdar'],
   ['ORCID', '0009-0004-1026-4357'],
   ['Registration authorization', '5 December 2026'],
-  ['Manuscript', <>C023 Rev. 005c — <em>Intelligence in Service of Lawful Continuity</em></>],
-  ['Plate', 'P060 candidate (d)'],
+  ['Manuscript', <>C023 Rev. 005c — <em>Intelligence in Service of Lawful Continuity</em> (<a href="/essays/canonical/intelligence-in-service-of-lawful-continuity" style={{ color: 'var(--gold-dim)' }}>candidate publication, 19 Dec 2026</a>)</>],
+  ['Plate', <>P060 candidate (d) (<a href="/system/plates/intelligence-in-service-of-lawful-continuity" style={{ color: 'var(--gold-dim)' }}>candidate publication, 19 Dec 2026</a>)</>],
   ['Supporting protocols', <>DIF-001 (<em>Differentiation of Inference</em>); LRT-IG-001A (<em>Productive Information Governance</em>)</>],
   ['Constitutional authority', <>C022 — <em>The Constitution of Productive Functionality</em></>],
   [
@@ -120,7 +122,8 @@ const UNRESOLVED_ROWS = [
   ['Independent executable replay', 'NOT ESTABLISHED'],
   ['Live remote repository verification', 'PENDING'],
   ['Freeze', 'HOLD'],
-  ['Publication', 'HOLD'],
+  ['Publication', 'HOLD as registered (5 Dec 2026) → CANDIDATE PUBLISHED by author ruling (19 Dec 2026)'],
+  ['T1 and T2 dispositions', 'PROPOSED (5 Dec 2026) → ADOPTED by author ruling (19 Dec 2026)'],
   ['Execution authority', 'NOT CONFERRED'],
 ]
 
@@ -174,7 +177,7 @@ export default function RegistrationSSPC023VR011() {
           <div className="essayStats">
             <span className="essayStat">Freeze · HOLD</span>
             <span className="essayStatDiv">·</span>
-            <span className="essayStat">Publication · HOLD</span>
+            <span className="essayStat">Publication · Candidate (19 Dec 2026)</span>
             <span className="essayStatDiv">·</span>
             <span className="essayStat">Execution authority · NOT CONFERRED</span>
           </div>
@@ -208,10 +211,39 @@ export default function RegistrationSSPC023VR011() {
                 Findings and verification results below are <strong>source-reported</strong>: they are stated as the registration records them. Their publication here does not re-verify them.
               </p>
               <p className="canonEssayPara">
-                Not published here: the C023 manuscript, the P060 plate, and the evidence archive, which is held outside the repository. The recorded statuses stand unchanged: <strong>Freeze: HOLD</strong>; <strong>Publication: HOLD</strong>; <strong>Execution authority: NOT CONFERRED</strong>.
+                Not published here: the evidence archive, which is held outside the repository. The C023 manuscript and the P060 plate are published separately, as a candidate, under the author ruling recorded below. The statuses registered on 5 December 2026 are retained as registered; later changes are dated and attributed to that ruling. <strong>Freeze: HOLD</strong>. <strong>Execution authority: NOT CONFERRED</strong>.
               </p>
               <p className="canonEssayPara" style={{ fontSize: '0.85em', color: 'var(--gray-lt)' }}>
                 Source of record: <span style={mono}>registrations/SSP-C023-VR-011.md</span>, summarized as present at commit <span style={mono}>fd81c5549b1223fe9b49159f371a59ad0712114d</span>.
+              </p>
+            </div>
+          </div>
+
+          {/* ── SUBSEQUENT AUTHOR RULING — recorded separately from the registration ── */}
+          <div className="plateDetailBlock" id="author-ruling-2026-12-19">
+            <div className="plateDetailBlockLabel">Subsequent Author Ruling · 19 December 2026</div>
+            <div className="canonEssayBody">
+              <p className="canonEssayPara">
+                Recorded separately. It does not amend the registration file, which is preserved unchanged.
+              </p>
+              <ol className="canonEssayPara" style={{ paddingLeft: '1.4rem', margin: '0.8rem 0' }}>
+                <li style={{ marginBottom: '0.5rem' }}>
+                  <strong>Publication: candidate.</strong> C023 Rev. 005c and P060 candidate (d) are published as a candidate constitutional synthesis:{' '}
+                  <a href="/essays/canonical/intelligence-in-service-of-lawful-continuity" style={{ color: 'var(--gold-dim)' }}>C023 essay</a> ·{' '}
+                  <a href="/system/plates/intelligence-in-service-of-lawful-continuity" style={{ color: 'var(--gold-dim)' }}>P060 plate</a>. The manuscript wording is unchanged.
+                </li>
+                <li style={{ marginBottom: '0.5rem' }}>
+                  <strong>T1 adopted</strong> as set out in section 3.
+                </li>
+                <li style={{ marginBottom: '0.5rem' }}>
+                  <strong>T2 adopted</strong> as set out in section 3, including its qualification.
+                </li>
+                <li>
+                  <strong>Disclosure limited to this registration.</strong> The publication notice reports only what this registration records. Later verification progress requires its own record.
+                </li>
+              </ol>
+              <p className="canonEssayPara">
+                Unchanged by the ruling: <strong>Freeze: HOLD</strong>; <strong>Execution authority: NOT CONFERRED</strong>; the open and pending requirements in section 4.
               </p>
             </div>
           </div>
@@ -269,6 +301,9 @@ export default function RegistrationSSPC023VR011() {
             <div className="plateDetailBlockLabel">3. Proposed Freeze-Manifest Dispositions</div>
             <div className="canonEssayBody">
               <p className="canonEssayPara">C023 Rev. 005c is <strong>not amended</strong>.</p>
+              <p className="canonEssayPara" style={{ fontSize: '0.9em', color: 'var(--gray-lt)' }}>
+                Registered as proposed on 5 December 2026. T1 and T2 were adopted by the author ruling of 19 December 2026 for the candidate publication. The final freeze-manifest disposition remains pending.
+              </p>
 
               <p className="canonEssayPara">
                 <strong>T1 — NSRL-11.</strong> C022 §VIII <em>Non-Sacrifice</em> and §IX <em>Productive Investment</em> govern the definition of NSRL-11 <strong>for C023 only</strong>. Other repository uses of NSRL-11 are not replaced, and no supersession is established:

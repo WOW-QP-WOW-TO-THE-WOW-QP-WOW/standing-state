@@ -24,7 +24,7 @@ const REGISTRATIONS = [
     subject: 'C023',
     title: 'C023 — Verification, Traceability and Resolution Record 11',
     date: '2026-12-05',
-    status: 'Freeze HOLD · Publication HOLD · Execution authority NOT CONFERRED',
+    status: 'Freeze HOLD · Publication CANDIDATE (19 Dec 2026) · Execution authority NOT CONFERRED',
     href: '/system/registrations/ssp-c023-vr-011',
   },
 ]
