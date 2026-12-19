@@ -55,6 +55,12 @@ const SYSTEM_LINKS = [
     href: '/system/scripture',
     sub: 'Source-text interpretation. Proverbs 1–25 decoded through the Romantic Philosophy of the Living Soul.'
   },
+  {
+    label: 'Registration Layer',
+    title: 'Registrations',
+    href: '/system/registrations',
+    sub: 'Research and verification registrations. Registration ≠ Verification ≠ Publication.'
+  },
 ]
 
 export default function SystemIndexPage() {
