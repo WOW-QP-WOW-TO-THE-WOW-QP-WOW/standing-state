@@ -1078,12 +1078,30 @@ export const PLATES = [
   ],
   relatedEssay: 'C022',
 },
+{
+  id: 'P060',
+  number: 'LX',
+  title: 'Intelligence in Service of Lawful Continuity',
+  slug: 'intelligence-in-service-of-lawful-continuity',
+  image: '/plates/p060-intelligence-in-service-of-lawful-continuity.png',
+  summary: 'Visual compression of C023 — Intelligence in Service of Lawful Continuity (Rev. 005c). The Apple traces a lawful relationship trajectory — form, develop, mature, fulfill, exhaust, transition — while identities remain invariant. KPCS differentiates three operational from two structural relationships. Candidate publication; execution authority not conferred.',
+  governingCondition: 'Marketplace → Servant (B_S) → Clairvoyant (𝒞) → Priest (Γ, J_AA) → Independent authorization → Realization through Reality Contact',
+  description: 'Plate LX (candidate d) encodes C023 — Intelligence in Service of Lawful Continuity, with the plate subtitle The Lawfulness of Reality and the Governance of Participation. Center: The Apple — A Lawful Relationship Trajectory — six stages: 1 Form (seed), 2 Develop (growth), 3 Mature (ripen), 4 Fulfill (function complete), 5 Exhaust (relationship ends), 6 Transition (new relationship); identities are invariant (I* = I*); relationships form, fulfill and may be exhausted. KPCS — Differentiated Governance: King (I^k), Servant (B_S), Clairvoyant (𝒞), Priest (Γ, J_AA); structural relationships (constitution): King builds Servant, King builds Clairvoyant; operational relationships (information flow): King → Priest, Servant → Clairvoyant, Clairvoyant → Priest. Numbered panels: I TFAL — Identity (I* = I*); II Differentiation (A^c = 𝒰 ∖ A, A ∩ A^c = ∅); III Invariant Identities (I*_apple, I*_green, I*_red); IV LRT (X_t+1 = f(X_t, a, d)); V Reality Contact (E_t = {e ∈ ℳ_t : B_S(e; I^k) = 1}); VI Relationship Exhaustion (χ_r(X_t1) = 1, χ_r(X_t2) = 0, t2 > t1); VII King — Blueprint; VIII Servant — Boundary (B_S : 𝒰_E × ℐ^k → {0,1}); IX Clairvoyant — Calculation (Ω_t^H, 𝔓_t); X Priest — Wisdom (𝒮_t, J_AA); XI Viability; XII Economy of Intelligence (𝒫 = ΔV − λΔR; Δ_π(s) = Q_π(s) − Q_stop(s)); XIII–XVIII Foundational Extensions: M12 Transition, Observer Valuation, Productive Investment, Evidence Governance, Authority Boundaries (Exec_prod(p,t) ⇒ [p ∈ 𝒮_t ∧ Auth_t(p) = 1]), Constitutional Closure. Footer: Integrity is the geometry. Results are the metric. Standing State Press · P060 · C023 · Rev. 005c · December 3, 2026. The manuscript remains the governing source for mathematical notation and architectural interpretation. Graphical conformance source-reported approved in registration SSP-C023-VR-011; published as a candidate by author ruling, 19 December 2026; execution authority not conferred. Web rendition 1400 × 1532 of the registered candidate (d) image (source SHA-256 1a78c48e…7fe1c). Lineage: C021 → C022 → C023 → P060.',
+  volume: 'Cross-Volume · Constitutional Architecture · Intelligence in Service of Lawful Continuity · Candidate',
+  chapter: 'C-Series · Constitutional Architecture · Rev. 005c · Intelligence in Service of Lawful Continuity',
+  linkedVars: ['xstar', 'phi'],
+  linkedGlossary: [
+    { label: 'I*', anchor: 'xstar' },
+    { label: 'Φ(x; I*)', anchor: 'phi' },
+  ],
+  relatedEssay: 'C023',
+},
 ]
 
 export const PLATES_META = {
   title: 'System Plates',
   subtitle: 'Canonical Structural Artifacts',
-  description: 'Fifty-eight plates constitute the visual authority layer of the Standing State system. Each plate encodes a structural condition — not decorative content. Glossary fixes meaning. Plates fix form. P048 is reserved pending constitutional review of C014.',
-  count: 58,
+  description: 'Fifty-nine plates constitute the visual authority layer of the Standing State system. Each plate encodes a structural condition — not decorative content. Glossary fixes meaning. Plates fix form. P048 is reserved pending constitutional review of C014.',
+  count: 59,
   volume: 'Volume I + Volume II (mixed) — The Biological Sabbath of Being Healthier · The Law of Growth',
 }
